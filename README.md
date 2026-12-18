@@ -12,7 +12,13 @@ Open [index.html](index.html) in a browser to explore the responsive, interactiv
 
 The portfolio records a production revision match to the local build. CRM delivery remains unverified. Automotive work belongs to the shop.
 
-The diagrams and workflow are original conceptual illustrations. They do not run the underlying product. This repository contains no production application, credentials or client records.
+The workflow is an original conceptual illustration. The screenshots below show the public website, captured November 23, 2026. The production commit was not independently verified. They do not run the underlying product. This repository contains no production application, credentials or client records.
+
+## Website screenshots
+
+[Desktop homepage](screenshots/desktop/home.webp) · [Desktop gallery](screenshots/desktop/gallery.webp) · [Mobile homepage](screenshots/mobile/home.webp)
+
+<img src="screenshots/desktop/home.webp" alt="Desktop homepage" width="48%"> <img src="screenshots/mobile/home.webp" alt="Mobile homepage" width="25%">
 
 ## Portfolio
 
