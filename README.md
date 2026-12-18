@@ -1,35 +1,26 @@
 # JGlow Customs
 
-A bilingual service website that helps drivers explore custom upgrades and prepare a quote inquiry.
+An interactive portfolio case study by **Christina Hanson** covering the bilingual JGlow Customs website.
 
-**Christina Hanson** · Website architecture and UX design
+[Open the case study](index.html) · [ChristinaHanson.net](https://christinahanson.net/portfolio/jglow-customs) · [JGlow Customs](https://www.jglowcustom.com)
 
-## Case study
+## Explore
 
-Open [index.html](index.html) in a browser to explore the responsive, interactive study.
+- Customer journey and mobile before/after comparison
+- Six development milestones
+- Three native website walkthroughs with captions and seekable transcripts
+- Interactive architecture explorer and technology notes
+- Verification findings, including failed checks and pending CRM delivery
+- Christina’s role and project scope
 
-## Evidence boundary
+Open `index.html` through a local static server to use the videos and captions. For example, run `python3 -m http.server 8000` from this folder and visit `http://localhost:8000`.
 
-The portfolio records a production revision match to the local build. CRM delivery remains unverified. Automotive work belongs to the shop.
+## Evidence and rights
 
-The workflow is an original conceptual illustration. The screenshots below show the public website, captured November 23, 2026. The production commit was not independently verified. They do not run the underlying product. This repository contains no production application, credentials or client records.
+The media is presentation material from the portfolio study. Promotional concepts are labeled as such. The recorded inquiry stops before submission. CRM delivery and conversion outcomes remain unverified.
 
-## Website screenshots
+This repository contains only the portfolio presentation. The production application and private business logic remain separate. Third-party marks and imagery belong to their respective owners. Display permissions must be confirmed before reuse.
 
-[Desktop homepage](screenshots/desktop/home.webp) · [Desktop gallery](screenshots/desktop/gallery.webp) · [Mobile homepage](screenshots/mobile/home.webp)
+## Maintenance
 
-<img src="screenshots/desktop/home.webp" alt="Desktop homepage" width="48%"> <img src="screenshots/mobile/home.webp" alt="Mobile homepage" width="25%">
-
-## Portfolio
-
-[ChristinaHanson.net](https://christinahanson.net/portfolio)
-
-## Rights
-
-All rights reserved. No license to the underlying product or proprietary systems is granted. Third-party names and marks belong to their respective owners.
-
-## Verify and update
-
-Run `node --test tests/*.test.cjs` with Node.js. Open `index.html` to inspect the visual study.
-
-For a new milestone, review the evidence and display permissions first. Update the case narrative in `index.html` and the corresponding illustrative stages in `demo.js` together. Keep source code, credentials, customer records and proprietary prompts out of this repository. Review the diff before merging. GitHub Pages can serve the static files from the repository root after a separate publishing decision.
+Update the case narrative, approved media, captions and verification findings together after a verified milestone. Review the public file list before each release.
